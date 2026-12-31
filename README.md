@@ -76,7 +76,7 @@ ever required, and the skill only *reads* the draft; it never makes your picks
 for you (you stay in control in the Sleeper app).
 
 - [`SKILL.md`](SKILL.md) — the skill itself (the board-reading loop + how it talks).
-- [`references/strategy.md`](references/strategy.md) — the half-PPR strategy playbook.
+- [`references/strategy/`](references/strategy/) — the half-PPR strategy playbook, one file per year.
 - [`references/data-sources.md`](references/data-sources.md) — the free data endpoints.
 - [`references/plan-template.md`](references/plan-template.md) — the blank tier sheet.
 - [`references/in-season-template.md`](references/in-season-template.md) — the post-draft in-season plan (roster, waivers, weekly routine).

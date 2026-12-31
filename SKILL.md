@@ -34,7 +34,11 @@ rules. Read it in full before the first recommendation.
 Where anything in this skill and the plan disagree, **the plan wins**. This
 skill only says how to read the board, how to build the plan, and how to talk.
 
-`references/strategy.md` is the generic half-PPR strategy playbook (RB/WR
+Strategy is kept by year in `references/strategy/<year>.md`. **Use the newest year**
+unless the user names another. After a season review, copy it to the next year's
+file and edit that; leave past years as they are.
+
+It is the generic half-PPR strategy playbook (RB/WR
 priority, QB streaming, TE tiers, byes, VALUE/REACH). Use it to
 *build* a plan when none exists, and as background — don't take round-by-round
 orders from it once a plan file exists.
@@ -59,12 +63,12 @@ username, then:
    `rec` value back to them and get a yes; scoring changes the entire board, so
    never assume it. Whatever they confirm, pull the matching ADP/projection feed
    (the `ppr` / `half-ppr` / `standard` variants in `references/data-sources.md`)
-   and apply the scoring adjustments in `references/strategy.md`. In **full PPR**
+   and apply the scoring adjustments in `references/strategy/<year>.md`. In **full PPR**
    especially, bump high-volume pass-catchers (slot WRs, receiving RBs, target-
    hog TEs) up and fade TD-dependent, low-catch players.
    **Also read DEF and K scoring** (`pts_allow_*`, `sack`, `int`, `fum_rec`,
    `def_td`, `fgm_*`, `fgmiss`) and note it in the plan. Stream to match it — see
-   *Match DEF and K to the scoring* in `references/strategy.md`.
+   *Match DEF and K to the scoring* in `references/strategy/<year>.md`.
 3. **Find the user's slot:**
    `https://api.sleeper.app/v1/user/<USERNAME>` → `user_id`, then
    `https://api.sleeper.app/v1/draft/<DRAFT_ID>` → `draft_order` maps `user_id` →
@@ -74,7 +78,7 @@ username, then:
    and tell the user which picks are back-to-back "turns."
 5. **Build the plan file** if one doesn't exist for this season: pull ADP and
    projections from `references/data-sources.md`, follow the method in
-   `references/strategy.md`, and fill in `references/plan-template.md`. Confirm
+   `references/strategy/<year>.md`, and fill in `references/plan-template.md`. Confirm
    the big pre-made decisions (elite QB target, when to take TE, late-round RB plan)
    with the user before draft day.
 
@@ -197,7 +201,7 @@ league — the draft is a fraction of it. Steps:
    the working directory.
 
 Keep this file so next season's setup — and mid-season decisions — are faster.
-`references/strategy.md` has the reasoning behind each routine step.
+`references/strategy/<year>.md` has the reasoning behind each routine step.
 
 ## In-season questions
 
@@ -207,7 +211,7 @@ For waivers, free agents, drops, trades or start/sit:
 2. Pull live rosters, transactions and trending players
    (`references/data-sources.md`).
 3. Apply *Claims, free agents and drops* and the routine in
-   `references/strategy.md`.
+   `references/strategy/<year>.md`.
 4. Answer in this format:
 
    > **Do: [add / claim / wait / trade / start] [Player]** — [one-line why].
