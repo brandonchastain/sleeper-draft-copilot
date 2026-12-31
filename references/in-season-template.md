@@ -3,6 +3,8 @@
 Written [date]. League: [N]-team, [scoring], [rounds] rounds.
 Waivers = **[FAAB with $[budget] / rolling priority]**, claims clear **[day]**.
 Trade deadline **[Week #]**.
+DEF scoring: **[points allowed counts? / sacks, turnovers, TDs only]** — stream for [...].
+K scoring: **[per yard or by range / miss penalty?]** — stream for [...].
 
 ## Final roster
 
@@ -29,9 +31,10 @@ you can avoid that week.
 ## Waiver strategy — [FAAB or rolling priority]
 
 *If rolling priority:* priority is a one-shot resource — win a claim and drop to
-the back. Spend it only on a true difference-maker (a backup who just inherited a
-job, a real breakout, a week-one starter for you). Otherwise submit nothing and
-keep your priority; get everyone else off the **free-agent pool** (no cost).
+the back. Spend it only on a player with a new, lasting role (a backup who just
+inherited a job, a real breakout). Never on a bye-week or short-term QB. Otherwise
+submit nothing and keep your priority; get everyone else off the **free-agent
+pool** (no cost).
 
 *If FAAB:* budget the season. Bid aggressively on league-winners early when your
 budget is full; save enough to compete for the one or two difference-makers that
@@ -40,7 +43,8 @@ appear midseason. Most weeks, use $0–low free-agent adds, not big bids.
 - **[Waiver day] AM:** check every starter's status + next week's byes; submit only
   high-value claims.
 - **Day after claims clear:** work the free-agent pool for streamers, bye fill-ins,
-  and upside; drop your worst bench player — **never a handcuff to one of your studs**.
+  and upside; drop your worst bench player — **never a handcuff to one of your
+  studs**, nor a late-round RB before Week 4 who still has a role.
 - **IR stash to claim on activation:** [player, earliest eligible week].
 
 ## Weekly routine (the part that wins the league)
@@ -51,8 +55,19 @@ appear midseason. Most weeks, use $0–low free-agent adds, not big bids.
 - **Saturday night:** set lineup by projection — no gut starts.
 - **Sunday, ~90 min before early kickoffs:** check inactives for every questionable
   starter. Never leave an OUT/inactive player in the lineup.
-- **Weeks 3–6:** sell high on any breakout to the managers who actually trade;
-  cut obvious busts by ~Week 5.
+- **After Monday night:** fill in the lineup log below.
+- **Week 4:** role check — snaps, targets, carries. Ignore point totals.
+- **Week 3 to the deadline:** sell any breakout while he's hot, two-for-one if you
+  need depth; cut obvious busts by ~Week 5.
+
+## Lineup log
+
+Actual vs. best possible points. Season totals: `/league/<LEAGUE_ID>/rosters` →
+`settings.fpts` / `settings.ppts`.
+
+| Week | Actual | Best possible | Left on bench | Miss to learn from |
+|---|---|---|---|---|
+| 1 | | | | |
 
 ## QB plan
 

@@ -59,6 +59,9 @@ username, then:
    and apply the scoring adjustments in `references/strategy.md`. In **full PPR**
    especially, bump high-volume pass-catchers (slot WRs, receiving RBs, target-
    hog TEs) up and fade TD-dependent, low-catch players.
+   **Also read DEF and K scoring** (`pts_allow_*`, `sack`, `int`, `fum_rec`,
+   `def_td`, `fgm_*`, `fgmiss`) and note it in the plan. Stream to match it — see
+   *Match DEF and K to the scoring* in `references/strategy.md`.
 3. **Find the user's slot:**
    `https://api.sleeper.app/v1/user/<USERNAME>` → `user_id`, then
    `https://api.sleeper.app/v1/draft/<DRAFT_ID>` → `draft_order` maps `user_id` →
@@ -136,13 +139,14 @@ plan file's specific calls always win.
   players.** Re-pull the correct ADP feed if scoring changes.
 - **RB/WR first — but not RB/WR *only*.** Your best chances to land startable RB
   and WR are rounds 1–7, so that's the default. The two sanctioned early
-  exceptions are an **elite QB with a rushing floor at a discount** and an
+  exceptions are an **elite QB at a discount** and an
   **elite TE that falls at a scarcity cliff** (both below) — taking those inside
   the RB/WR window is correct, not a violation. Everything else (a second TE, a
-  pocket-passer QB, any K/DEF) stays out of the early rounds.
+  non-elite QB, any K/DEF) stays out of the early rounds.
 - **QB:** in a 1-QB league, either land one elite target at a real discount or
-  stream two mid/late QBs on offset bye weeks. Never pay a mid-round price for a
-  pocket passer with no rushing floor. (See the streaming path in the plan.)
+  stream two mid/late QBs on offset bye weeks. Don't pay a mid-round price when
+  similar QBs will last. A rushing floor is a tiebreaker, not a requirement. (See
+  the streaming path in the plan.)
 - **TE:** take one from your tier before it empties, then stop. Don't reach a
   round early for a name; don't chase a second TE.
 - **Late RBs: prefer ceiling over handcuffs.** Spend late-round RB picks on backs
@@ -150,7 +154,8 @@ plan file's specific calls always win.
   chip). A pure handcuff is only worth it as insurance for your *own* early RB
   stud, and only if that backup would actually start if the stud went down — if
   the backup is a special-teamer or on IR, take a ceiling RB instead. Never draft
-  another manager's handcuff.
+  another manager's handcuff. **Hold them through Week 4** unless they lose
+  their role.
 - **Byes:** ignore until the middle rounds; from then on use bye week only as a
   tiebreaker between close options, never to jump tiers.
 - **VALUE / REACH:** a player flagged VALUE (falling below expert rank) wins ties
@@ -174,7 +179,8 @@ league — the draft is a fraction of it. Steps:
    `https://api.sleeper.app/v1/league/<LEAGUE_ID>` → `settings`: waiver type
    (`waiver_type`/`waiver_budget` → **FAAB** vs **rolling priority**), `waiver_day`
    / when claims clear, and `trade_deadline`. Write the routine to match the
-   actual format — don't assume FAAB.
+   actual format — don't assume FAAB. `waiver_budget` can be set even in a
+   priority league, so never infer FAAB from it alone.
 3. **Find bye clusters** — weeks where 2+ of the user's starters are off. Flag the
    worst one so they avoid stacking a third that week.
 4. **Build the watch list** — injuries to monitor Week 1, committee backfields,
@@ -182,8 +188,10 @@ league — the draft is a fraction of it. Steps:
    candidates if they pop early.
 5. **Set the QB plan** — if they landed a set-and-forth QB, note the one bye week
    to stream; if they're streaming two QBs, note the offset byes.
-6. Fill in the rest of `references/in-season-template.md` (waiver strategy,
-   weekly routine, sell-high window) and save it to the working directory.
+6. **Record the DEF and K scoring** and what to stream for.
+7. Fill in the rest of `references/in-season-template.md` (waiver strategy,
+   weekly routine, Week 4 role check, sell-high window, lineup log) and save it to
+   the working directory.
 
 Keep this file so next season's setup — and mid-season decisions — are faster.
 `references/strategy.md` has the reasoning behind each routine step.

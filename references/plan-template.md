@@ -2,6 +2,7 @@
 
 **Draft: [date/time] · [clock]s clock · Sleeper ([league name])**
 Format: [roster_positions, e.g. 1 QB / 2 RB / 2 WR / 1 TE / 1 FLEX / 1 K / 1 DEF / 6 bench] — [rounds] rounds.
+DEF scoring: [points allowed counts?] · K scoring: [per yard or by range / miss penalty?]
 **This file is the single source of truth.** Where the skill's generic rules
 conflict with this file, THIS FILE WINS.
 

@@ -30,10 +30,11 @@ never assume it, and pull the matching ADP/projection feed to match.
 1. **Rounds 1–7: RB and WR only.** This is where startable backs and receivers
    are available. Build your 2 RB / 2 RB + FLEX and 2–3 WR core here. Don't spend
    these picks on QB/TE/K/DEF unless an elite one falls to a real discount.
-2. **QB:** either (a) land one elite target *at a discount* — a QB with a rushing
-   floor is worth a small reach because the floor is real points — or (b) stream:
-   draft two mid/late QBs on **offset bye weeks** and start the better matchup each
-   week. Never pay a mid-round price for a pocket passer with no rushing upside.
+2. **QB:** either (a) land one elite target *at a discount*, or (b) stream: draft
+   two mid/late QBs on **offset bye weeks** and start the better matchup each week.
+   Don't pay a mid-round price when similar QBs will last. A rushing floor breaks
+   ties; it isn't a requirement. *(2026: Daniels, a Round 6 rushing QB, finished
+   QB15. Burrow, Prescott and Love made the top 4; Love was a last-round pick.)*
 3. **TE — two valid paths, pick one and commit:**
    - **(a) Elite TE early — take him when ALL FOUR are true.** This overrides a
      "WR/RB here" row in the plan. Take an elite TE in the early-middle rounds
@@ -65,8 +66,42 @@ never assume it, and pull the matching ADP/projection feed to match.
    Handcuffing is a minor, situational move: worth *one* pick only as insurance
    for your own early RB stud, and only if that backup would truly start if the
    stud went down. If he wouldn't (special-teamer, buried, on IR), take a ceiling
-   RB instead. Never draft another manager's handcuff.
-6. **K and DEF: last two picks.** Stream both in-season off free agency.
+   RB instead. Never draft another manager's handcuff. **Hold late RBs through
+   Week 4** unless they lose their role; they need time to earn one. *(2026: Braelon
+   Allen, a Round 12 pick cut after Week 1, finished RB19.)*
+6. **K and DEF: last two picks.** Stream both in-season off free agency, matched
+   to the league's scoring (below).
+
+## Draft timing: measure the drop
+
+Draft a position early when the drop from its stars to the last starter is large.
+Compare points per game for the top player and the last starter (QB12, RB24, TE12
+in a 12-team, 1-QB league). *(2026: ~7 at QB, ~17 at RB, ~6 at TE.)*
+
+## Star targets vs. floor
+
+- **Star target** — a season average only a handful of players reach.
+- **Floor** — a player's 25th-percentile week. Never call an average a floor.
+
+Half-PPR, 12-team, 2026 through Week 16. Refresh each season:
+
+| Pos | Star target (avg) | Players reaching it | Last-starter avg |
+|---|---|---|---|
+| QB | 18+ | 9 | ~17 |
+| RB | 15+ | 10 | ~9 |
+| WR | 15+ | 6 | ~10-12 |
+| TE | 10+ | 5 | ~7 |
+
+Start high floors; keep ceiling on the bench. When you're the underdog, start
+ceiling.
+
+## Match DEF and K to the scoring
+
+- **DEF:** if `pts_allow_*` are all 0, ignore points-allowed rankings and stream for
+  sacks, turnovers and TDs. Otherwise weigh both.
+- **K:** if `fgm_yds` pays per yard and `fgmiss` is 0, chase attempts and distance.
+  An offense that moves the ball but stalls in the red zone is ideal. If misses
+  cost points, weigh accuracy.
 
 ## Byes
 
@@ -98,18 +133,25 @@ The draft is a fraction of the season. Activity wins leagues. Save a per-league
 in-season file with:
 
 - **Waiver strategy.** Know the format: **rolling priority** (a one-shot resource —
-  spend it only on a true difference-maker, then you drop to the back) vs **FAAB**
-  (budget your bids). Most weekly moves should come from the **free-agent pool**
-  (no priority/budget cost) the day after waivers clear.
+  spend it only on a player with a **new, lasting role**, then you drop to the
+  back) vs **FAAB** (budget your bids). Never spend priority on a bye-week or
+  short-term QB. Most weekly moves should come from the **free-agent pool** (no
+  priority/budget cost) the day after waivers clear.
 - **Weekly routine:**
   - *Tuesday AM:* check every starter's status + next week's byes; submit only
     high-value waiver claims.
   - *Wednesday:* confirm claims; work the free-agent pool for streamers and
-    upside; drop your worst bench player (never a handcuff to your own stud).
+    upside; drop your worst bench player (never a handcuff to your own stud, nor a
+    late-round RB before Week 4 who still has a role).
   - *Saturday night:* set the lineup by projection — no gut starts.
   - *Sunday ~90 min before kickoff:* check inactives for every questionable
     starter; never leave an OUT player in the lineup.
-- **Sell-high window (weeks 3–6):** trade breakouts to the managers who actually
-  trade, before regression. Cut obvious busts by ~week 5.
+  - *After Monday:* log actual vs. best possible lineup points. A gap wider than
+    the league average means start/sit decisions are costing you.
+- **Week 4 role check:** use game logs for snaps, targets and carries, not points.
+  Three or four weeks of points mislead; keep setting lineups by projection.
+- **Sell high (Week 3 to the trade deadline):** trade a breakout while he's hot, to
+  the managers who actually trade. Prefer two-for-one when you need depth. Cut
+  obvious busts by ~week 5.
 - **Watch list:** injuries to monitor, committee backfields, IR stashes to claim
   on activation, boom-bust players who are trade-chip candidates if they pop.
