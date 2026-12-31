@@ -96,12 +96,15 @@ in a 12-team, 1-QB league). *(2026: ~7 at QB, ~17 at RB, ~6 at TE.)*
 
 Half-PPR, 12-team, 2026 through Week 16. Refresh each season:
 
-| Pos | Star target (avg) | Players reaching it | Last-starter avg |
-|---|---|---|---|
-| QB | 18+ | 9 | ~17 |
-| RB | 15+ | 10 | ~9 |
-| WR | 15+ | 6 | ~10-12 |
-| TE | 10+ | 5 | ~7 |
+| Pos | Star target (avg) | Players reaching it | Star floor | Last-starter avg | Starter floor |
+|---|---|---|---|---|---|
+| QB | 18+ | 9 | 15.6 | ~17 | 14.2 |
+| RB | 15+ | 10 | 11.9 | ~9 | 8.4 |
+| WR | 15+ | 6 | 10.2 | ~10-12 | 7.5 |
+| TE | 10+ | 5 | 8.7 | ~7 | 5.2 |
+
+Star floor is typical of players who reach the target; starter floor, of the top 12
+(top 24 at RB and WR). K and DEF depend on league scoring; see the takeaways.
 
 Anchor each position with one steady starter, then fill the bench with ceiling.
 Default to consistency. When you're the underdog, start ceiling.

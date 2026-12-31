@@ -26,8 +26,8 @@ team slightly.
   scarce, which is why the room opened with RB/WR and stacked them. Measure abundance as
   the drop from the top player to the last starter: about 7 points a game at QB, 17 at RB
   and 6 at TE.
-- **Wait on QB.** Jordan Love, a last-round pick in this league, averaged 20.0. My Round 6
-  pick, Jayden Daniels, averaged 15.6.
+- **Wait on QB.** Jordan Love, a last-round pick in this league, averaged 20.8. My Round 6
+  pick, Jayden Daniels, averaged 16.0.
 - **Give late RBs time.** I cut Braelon Allen, a Round 12 pick, after Week 1. He finished
   RB19.
 
@@ -36,17 +36,24 @@ team slightly.
 Look for three things in the game log: the floor, the tendency to pop off, and boom-bust.
 
 - **Star target:** a season average few players reach.
-- **Floor:** a player's 25th-percentile week.
+- **Floor:** a player's 25th-percentile week. He beats it three weeks in four.
+- **Star floor:** the typical floor among players who reach the star target.
+- **Starter floor:** the typical floor among the top 12, or the top 24 at RB and WR.
 
-| Position | Star target (average) | Players reaching it | Last-starter average |
-| --- | --- | --- | --- |
-| [QB](https://www.edgehalla.com/fantasy-football/leaders/qb/half-ppr) | 18+ | 9 | about 17 |
-| [RB](https://www.edgehalla.com/fantasy-football/leaders/rb/half-ppr) | 15+ | 10 | about 9 |
-| [WR](https://www.edgehalla.com/fantasy-football/leaders/wr/half-ppr) | 15+ | 6 | about 10–12 |
-| [TE](https://www.edgehalla.com/fantasy-football/leaders/te/half-ppr) | 10+ | 5 | about 7 |
+| Position | Star target (average) | Players reaching it | Star floor | Last-starter average | Starter floor |
+| --- | --- | --- | --- | --- | --- |
+| [QB](https://www.edgehalla.com/fantasy-football/leaders/qb/half-ppr) | 18+ | 9 | 15.6 | about 17 | 14.2 |
+| [RB](https://www.edgehalla.com/fantasy-football/leaders/rb/half-ppr) | 15+ | 10 | 11.9 | about 9 | 8.4 |
+| [WR](https://www.edgehalla.com/fantasy-football/leaders/wr/half-ppr) | 15+ | 6 | 10.2 | about 10–12 | 7.5 |
+| [TE](https://www.edgehalla.com/fantasy-football/leaders/te/half-ppr) | 10+ | 5 | 8.7 | about 7 | 5.2 |
+| K | 10+ | 9 | 6.6 | about 9 | 6.8 |
+| DEF | 7+ | 1 | 5.0 | about 6 | 3.5 |
 
-My rough marks for the rest are 10+ for a kicker and 7+ for a defense. Neither is checked
-against this league's scoring.
+Floors, K and DEF are calculated from
+[nflverse](https://github.com/nflverse/nflverse-data) weekly stats under this league's
+scoring. DEF leaves out fourth-down stops (1 point each), so its numbers run slightly low.
+
+A star kicker's floor is no better than any starter's, so don't pay for one.
 
 **Use the log for role and projections for weekly starts.** Three or four weeks of points
 misled on three of my players, so check snaps, targets and carries instead.
@@ -112,7 +119,7 @@ Judge the drop as hard as the add: I cut C.J. Stroud for a kicker, and he finish
 | Bears DEF | 9 | Dropped in Week 10 |
 | Buccaneers DEF | 10 | Dropped 10 minutes later for Juwan Johnson |
 | **Juwan Johnson** | 10 | McBride's backup; low floor, but popped to about 10 every few games; kept; TE14 |
-| **Jason Sanders** | 10 | Overlooked; became the entire Jets offense as Bates slipped; kept; top-two kicker |
+| **Jason Sanders** | 10 | Overlooked; became the entire Jets offense as Bates slipped; kept; #2 kicker |
 | Ravens DEF | 16 | Dropped in Week 17 |
 | Panthers DEF | 17 | On the roster |
 | Savion Williams | 17 | On the roster; replaced Rico Dowdle |
