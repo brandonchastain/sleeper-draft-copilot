@@ -8,7 +8,10 @@ description: >
   Sleeper's public read-only API (no login needed), tracks who's gone, and
   recommends the pick against the user's tier sheet and strategy. Also use to
   set up before a draft (find the draft_id, confirm the user's slot and roster
-  settings) and to build or update the tier sheet from live ADP.
+  settings) and to build or update the tier sheet from live ADP. Also use
+  in-season for a Sleeper league: waiver claims, free-agent pickups, drops,
+  trades and start/sit — triggers on "who should I pick up", "should I claim",
+  "who do I drop", "who should I start".
 ---
 
 # Sleeper Draft Co-Pilot
@@ -195,6 +198,21 @@ league — the draft is a fraction of it. Steps:
 
 Keep this file so next season's setup — and mid-season decisions — are faster.
 `references/strategy.md` has the reasoning behind each routine step.
+
+## In-season questions
+
+For waivers, free agents, drops, trades or start/sit:
+
+1. Read the in-season plan file. If there isn't one, build it (above).
+2. Pull live rosters, transactions and trending players
+   (`references/data-sources.md`).
+3. Apply *Claims, free agents and drops* and the routine in
+   `references/strategy.md`.
+4. Answer in this format:
+
+   > **Do: [add / claim / wait / trade / start] [Player]** — [one-line why].
+   > Drop: [Player], or none.
+   > Risk: [the main way this goes wrong].
 
 ## Notes
 

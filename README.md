@@ -25,6 +25,8 @@ plug in your own league; nothing is hard-coded.
 - **Live monitoring:** ask it to watch the board and it flags position runs and
   when players in your plan get taken.
 - **After the draft:** saves your roster plus a waiver / weekly-lineup routine.
+- **In-season:** ask *"who should I pick up?"* or *"who do I drop?"* and it checks
+  your league's live rosters and transactions first.
 
 ## Install
 

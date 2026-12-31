@@ -18,7 +18,10 @@ Base: `https://api.sleeper.app/v1`
 - **Rosters / season totals:** `/league/<LEAGUE_ID>/rosters` → `players`, `starters`,
   `settings.{wins,losses,fpts,ppts,waiver_position}` (`ppts` = best possible points).
 - **Transactions:** `/league/<LEAGUE_ID>/transactions/<WEEK>` → waiver claims (won
-  and failed), free-agent adds, trades.
+  and failed), free-agent adds, trades. A Tuesday claim is logged under the week
+  just played.
+- **Trending players:** `/players/nfl/trending/add?lookback_hours=24&limit=25` (or
+  `drop`) → `player_id`, `count`. Map IDs with the player master.
 - **Weekly scores:** `/league/<LEAGUE_ID>/matchups/<WEEK>` → `starters`,
   `players_points`.
 - **User lookup:** `/user/<USERNAME>` → `user_id`.

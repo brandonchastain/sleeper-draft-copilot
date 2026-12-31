@@ -45,6 +45,10 @@ appear midseason. Most weeks, use $0–low free-agent adds, not big bids.
 - **Day after claims clear:** work the free-agent pool for streamers, bye fill-ins,
   and upside; drop your worst bench player — **never a handcuff to one of your
   studs**, nor a late-round RB before Week 4 who still has a role.
+- **Before any claim:** would he clear to free agency? If so, wait.
+- **Before any drop:** is the player you're cutting worth more than the add?
+- **Free-agent search:** trending adds → recent drops by other teams → sort by
+  projection → check role in the game log.
 - **IR stash to claim on activation:** [player, earliest eligible week].
 
 ## Weekly routine (the part that wins the league)
@@ -73,6 +77,15 @@ Actual vs. best possible points. Season totals: `/league/<LEAGUE_ID>/rosters` �
 
 [Set-and-forget with [QB] — stream one week for the Week [#] bye.]
 [Or: streaming [QB1] / [QB2] on offset byes — start the better matchup weekly.]
+
+## Injury depth
+
+| Pos | Backup | Free agents thin or plentiful? |
+|---|---|---|
+| QB | | |
+| RB | | |
+| WR | | |
+| TE | | |
 
 ## Player notes / watch list
 

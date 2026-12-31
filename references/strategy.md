@@ -72,6 +72,13 @@ never assume it, and pull the matching ADP/projection feed to match.
 6. **K and DEF: last two picks.** Stream both in-season off free agency, matched
    to the league's scoring (below).
 
+## Judge ADP before trusting it
+
+Take the best player left, by position or across positions as your roster needs.
+Cross-check ADP across at least two sources, then against last season's game log. A
+price far from actual production is a VALUE or REACH candidate. Rookies and players
+in a new role have no useful log; lean on projections there.
+
 ## Draft timing: measure the drop
 
 Draft a position early when the drop from its stars to the last starter is large.
@@ -82,6 +89,8 @@ in a 12-team, 1-QB league). *(2026: ~7 at QB, ~17 at RB, ~6 at TE.)*
 
 - **Star target** — a season average only a handful of players reach.
 - **Floor** — a player's 25th-percentile week. Never call an average a floor.
+- **Boom-bust** — a few big games carry the average. *(2026: Coker scored 41% of
+  his points in two games.)*
 
 Half-PPR, 12-team, 2026 through Week 16. Refresh each season:
 
@@ -92,8 +101,8 @@ Half-PPR, 12-team, 2026 through Week 16. Refresh each season:
 | WR | 15+ | 6 | ~10-12 |
 | TE | 10+ | 5 | ~7 |
 
-Start high floors; keep ceiling on the bench. When you're the underdog, start
-ceiling.
+Anchor each position with one steady starter, then fill the bench with ceiling.
+Default to consistency. When you're the underdog, start ceiling.
 
 ## Match DEF and K to the scoring
 
@@ -127,6 +136,20 @@ If you have a prior-season draft from the same league, pull it and note:
 Order the two picks in a back-to-back "turn" by what the managers picking between
 them are likely to grab: take the position they're *more* likely to steal first.
 
+## Claims, free agents and drops
+
+- **Waivers are temporary.** Kickoff or a drop puts a player on waivers; if nobody
+  claims him, he becomes a free agent. Claim only when another team is likely to.
+  *(2026: Love was dropped, went unclaimed and cost nothing. He finished QB4.)*
+- **Make risky bets from the free-agent pool.** They cost only a roster spot.
+- **Finding free agents:** start with trending adds and players other teams just
+  dropped. Sort who's available by projection, then check the game log for role.
+- **Judge the drop as hard as the add.** Never cut a useful player for a K, a DEF or
+  a short-term fill-in. *(2026: Stroud, cut for a kicker, finished QB7.)*
+- **Injury depth:** expect injuries at QB, RB, WR and TE. Keep a usable backup where
+  free agents are thin; stream where they're plentiful. When a player returns,
+  recheck his snaps before starting him.
+
 ## In-season routine template (save after the draft)
 
 The draft is a fraction of the season. Activity wins leagues. Save a per-league
@@ -152,6 +175,7 @@ in-season file with:
   Three or four weeks of points mislead; keep setting lineups by projection.
 - **Sell high (Week 3 to the trade deadline):** trade a breakout while he's hot, to
   the managers who actually trade. Prefer two-for-one when you need depth. Cut
-  obvious busts by ~week 5.
+  obvious busts by ~week 5. *(2026: Burden averaged 14.3 over Weeks 5–8, was traded,
+  then averaged 9.5.)*
 - **Watch list:** injuries to monitor, committee backfields, IR stashes to claim
   on activation, boom-bust players who are trade-chip candidates if they pop.
