@@ -1,6 +1,6 @@
 # Strategy playbook 2026 (half-PPR, generalizable)
 
-Includes lessons from the 2026 season.
+Includes lessons from the 2026 season. Evidence: [takeaways](takeaways.md).
 
 Use this to *build* a plan file when none exists, and as background. Once a plan
 file exists, take round-by-round orders from the plan, not from here.
