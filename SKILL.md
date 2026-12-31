@@ -27,8 +27,10 @@ and to build their plan file.
 
 ## The plan file is the authority
 
-Each league/season gets one plan file, e.g. `draft_plan_<season>.md` in the
-user's working directory. **That file is the single source of truth** — the
+Each league/season gets one plan file: `plans/<season>/draft_plan.md` in the
+user's working directory. Create the season folder if it's missing. With several
+leagues, use `draft_plan_<league>.md`. If the folder is empty, check the working
+directory for an older `draft_plan_<season>.md`. **That file is the single source of truth** — the
 turn-by-turn plan, pre-made decisions, tiers, injury/suspension flags, and bye
 rules. Read it in full before the first recommendation.
 Where anything in this skill and the plan disagree, **the plan wins**. This
@@ -171,7 +173,7 @@ plan file's specific calls always win.
 ## After the draft — generate the in-season plan
 
 As soon as the draft finishes (or when the user asks), build an in-season plan
-file, e.g. `in_season_plan_<season>.md`, from
+file, `plans/<season>/in_season_plan.md`, from
 `references/in-season-template.md`. This is the part that actually wins the
 league — the draft is a fraction of it. Steps:
 
@@ -193,10 +195,11 @@ league — the draft is a fraction of it. Steps:
    to stream; if they're streaming two QBs, note the offset byes.
 6. **Record the DEF and K scoring** and what to stream for.
 7. Fill in the rest of `references/in-season-template.md` (waiver strategy,
-   weekly routine, Week 4 role check, sell-high window, lineup log) and save it to
-   the working directory.
+   weekly routine, Week 4 role check, sell-high window, lineup log) and save it
+   beside the draft plan.
 
 Keep this file so next season's setup — and mid-season decisions — are faster.
+At setup, read last season's folder first.
 `references/strategy.md` has the reasoning behind each routine step.
 
 ## In-season questions

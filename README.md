@@ -79,6 +79,7 @@ for you (you stay in control in the Sleeper app).
 - [`references/strategy.md`](references/strategy.md) — the half-PPR strategy playbook.
 - [`references/data-sources.md`](references/data-sources.md) — the free data endpoints.
 - [`references/plan-template.md`](references/plan-template.md) — the blank tier sheet.
+- [`plans/`](plans/README.md) — your saved plans, one folder per season.
 - [`references/in-season-template.md`](references/in-season-template.md) — the post-draft in-season plan (roster, waivers, weekly routine).
 
 ## License
