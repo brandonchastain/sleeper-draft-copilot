@@ -15,6 +15,15 @@ Base: `https://api.sleeper.app/v1`
   `pick_no`, `round`, `draft_slot`, `picked_by`, `metadata.{first_name,last_name,position,team}`.
 - **League settings:** `/league/<LEAGUE_ID>` → `roster_positions`,
   `settings.num_teams`, `scoring_settings` (`rec`: 1=PPR, 0.5=half, 0=standard).
+- **Rosters / season totals:** `/league/<LEAGUE_ID>/rosters` → `players`, `starters`,
+  `settings.{wins,losses,fpts,ppts,waiver_position}` (`ppts` = best possible points).
+- **Transactions:** `/league/<LEAGUE_ID>/transactions/<WEEK>` → waiver claims (won
+  and failed), free-agent adds, trades. A Tuesday claim is logged under the week
+  just played.
+- **Trending players:** `/players/nfl/trending/add?lookback_hours=24&limit=25` (or
+  `drop`) → `player_id`, `count`. Map IDs with the player master.
+- **Weekly scores:** `/league/<LEAGUE_ID>/matchups/<WEEK>` → `starters`,
+  `players_points`.
 - **User lookup:** `/user/<USERNAME>` → `user_id`.
 - **Player master (big, ~5MB):** `/players/nfl` → per-player `depth_chart_order`,
   `injury_status`, `status`, `team`, `position`. This is how you catch a starter

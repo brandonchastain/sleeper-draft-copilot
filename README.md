@@ -25,6 +25,8 @@ plug in your own league; nothing is hard-coded.
 - **Live monitoring:** ask it to watch the board and it flags position runs and
   when players in your plan get taken.
 - **After the draft:** saves your roster plus a waiver / weekly-lineup routine.
+- **In-season:** ask *"who should I pick up?"* or *"who do I drop?"* and it checks
+  your league's live rosters and transactions first.
 
 ## Install
 
@@ -74,7 +76,7 @@ ever required, and the skill only *reads* the draft; it never makes your picks
 for you (you stay in control in the Sleeper app).
 
 - [`SKILL.md`](SKILL.md) — the skill itself (the board-reading loop + how it talks).
-- [`references/strategy.md`](references/strategy.md) — the half-PPR strategy playbook.
+- [`references/strategy/`](references/strategy/) — one folder per year: the playbook and that season's takeaways ([2026](references/strategy/2026/takeaways.md)).
 - [`references/data-sources.md`](references/data-sources.md) — the free data endpoints.
 - [`references/plan-template.md`](references/plan-template.md) — the blank tier sheet.
 - [`references/in-season-template.md`](references/in-season-template.md) — the post-draft in-season plan (roster, waivers, weekly routine).

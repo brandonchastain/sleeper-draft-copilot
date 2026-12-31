@@ -8,7 +8,10 @@ description: >
   Sleeper's public read-only API (no login needed), tracks who's gone, and
   recommends the pick against the user's tier sheet and strategy. Also use to
   set up before a draft (find the draft_id, confirm the user's slot and roster
-  settings) and to build or update the tier sheet from live ADP.
+  settings) and to build or update the tier sheet from live ADP. Also use
+  in-season for a Sleeper league: waiver claims, free-agent pickups, drops,
+  trades and start/sit — triggers on "who should I pick up", "should I claim",
+  "who do I drop", "who should I start".
 ---
 
 # Sleeper Draft Co-Pilot
@@ -31,7 +34,17 @@ rules. Read it in full before the first recommendation.
 Where anything in this skill and the plan disagree, **the plan wins**. This
 skill only says how to read the board, how to build the plan, and how to talk.
 
-`references/strategy.md` is the generic half-PPR strategy playbook (RB/WR
+Strategy is kept by year in `references/strategy/<year>/`. **Use the newest year**
+unless the user names another.
+
+- `playbook.md` — the rules to follow.
+- `takeaways.md` — that season's notes and data, the evidence behind the rules. Where
+  they disagree, the playbook wins.
+
+After a season review, copy the playbook into the next year's folder and edit it
+there; leave past years as they are.
+
+The playbook is the generic half-PPR strategy (RB/WR
 priority, QB streaming, TE tiers, byes, VALUE/REACH). Use it to
 *build* a plan when none exists, and as background — don't take round-by-round
 orders from it once a plan file exists.
@@ -56,9 +69,12 @@ username, then:
    `rec` value back to them and get a yes; scoring changes the entire board, so
    never assume it. Whatever they confirm, pull the matching ADP/projection feed
    (the `ppr` / `half-ppr` / `standard` variants in `references/data-sources.md`)
-   and apply the scoring adjustments in `references/strategy.md`. In **full PPR**
+   and apply the scoring adjustments in `references/strategy/<year>/playbook.md`. In **full PPR**
    especially, bump high-volume pass-catchers (slot WRs, receiving RBs, target-
    hog TEs) up and fade TD-dependent, low-catch players.
+   **Also read DEF and K scoring** (`pts_allow_*`, `sack`, `int`, `fum_rec`,
+   `def_td`, `fgm_*`, `fgmiss`) and note it in the plan. Stream to match it — see
+   *Match DEF and K to the scoring* in `references/strategy/<year>/playbook.md`.
 3. **Find the user's slot:**
    `https://api.sleeper.app/v1/user/<USERNAME>` → `user_id`, then
    `https://api.sleeper.app/v1/draft/<DRAFT_ID>` → `draft_order` maps `user_id` →
@@ -68,7 +84,7 @@ username, then:
    and tell the user which picks are back-to-back "turns."
 5. **Build the plan file** if one doesn't exist for this season: pull ADP and
    projections from `references/data-sources.md`, follow the method in
-   `references/strategy.md`, and fill in `references/plan-template.md`. Confirm
+   `references/strategy/<year>/playbook.md`, and fill in `references/plan-template.md`. Confirm
    the big pre-made decisions (elite QB target, when to take TE, late-round RB plan)
    with the user before draft day.
 
@@ -136,13 +152,14 @@ plan file's specific calls always win.
   players.** Re-pull the correct ADP feed if scoring changes.
 - **RB/WR first — but not RB/WR *only*.** Your best chances to land startable RB
   and WR are rounds 1–7, so that's the default. The two sanctioned early
-  exceptions are an **elite QB with a rushing floor at a discount** and an
+  exceptions are an **elite QB at a discount** and an
   **elite TE that falls at a scarcity cliff** (both below) — taking those inside
   the RB/WR window is correct, not a violation. Everything else (a second TE, a
-  pocket-passer QB, any K/DEF) stays out of the early rounds.
+  non-elite QB, any K/DEF) stays out of the early rounds.
 - **QB:** in a 1-QB league, either land one elite target at a real discount or
-  stream two mid/late QBs on offset bye weeks. Never pay a mid-round price for a
-  pocket passer with no rushing floor. (See the streaming path in the plan.)
+  stream two mid/late QBs on offset bye weeks. Don't pay a mid-round price when
+  similar QBs will last. A rushing floor is a tiebreaker, not a requirement. (See
+  the streaming path in the plan.)
 - **TE:** take one from your tier before it empties, then stop. Don't reach a
   round early for a name; don't chase a second TE.
 - **Late RBs: prefer ceiling over handcuffs.** Spend late-round RB picks on backs
@@ -150,7 +167,8 @@ plan file's specific calls always win.
   chip). A pure handcuff is only worth it as insurance for your *own* early RB
   stud, and only if that backup would actually start if the stud went down — if
   the backup is a special-teamer or on IR, take a ceiling RB instead. Never draft
-  another manager's handcuff.
+  another manager's handcuff. **Hold them through Week 4** unless they lose
+  their role.
 - **Byes:** ignore until the middle rounds; from then on use bye week only as a
   tiebreaker between close options, never to jump tiers.
 - **VALUE / REACH:** a player flagged VALUE (falling below expert rank) wins ties
@@ -174,7 +192,8 @@ league — the draft is a fraction of it. Steps:
    `https://api.sleeper.app/v1/league/<LEAGUE_ID>` → `settings`: waiver type
    (`waiver_type`/`waiver_budget` → **FAAB** vs **rolling priority**), `waiver_day`
    / when claims clear, and `trade_deadline`. Write the routine to match the
-   actual format — don't assume FAAB.
+   actual format — don't assume FAAB. `waiver_budget` can be set even in a
+   priority league, so never infer FAAB from it alone.
 3. **Find bye clusters** — weeks where 2+ of the user's starters are off. Flag the
    worst one so they avoid stacking a third that week.
 4. **Build the watch list** — injuries to monitor Week 1, committee backfields,
@@ -182,11 +201,28 @@ league — the draft is a fraction of it. Steps:
    candidates if they pop early.
 5. **Set the QB plan** — if they landed a set-and-forth QB, note the one bye week
    to stream; if they're streaming two QBs, note the offset byes.
-6. Fill in the rest of `references/in-season-template.md` (waiver strategy,
-   weekly routine, sell-high window) and save it to the working directory.
+6. **Record the DEF and K scoring** and what to stream for.
+7. Fill in the rest of `references/in-season-template.md` (waiver strategy,
+   weekly routine, Week 4 role check, sell-high window, lineup log) and save it to
+   the working directory.
 
 Keep this file so next season's setup — and mid-season decisions — are faster.
-`references/strategy.md` has the reasoning behind each routine step.
+`references/strategy/<year>/playbook.md` has the reasoning behind each routine step.
+
+## In-season questions
+
+For waivers, free agents, drops, trades or start/sit:
+
+1. Read the in-season plan file. If there isn't one, build it (above).
+2. Pull live rosters, transactions and trending players
+   (`references/data-sources.md`).
+3. Apply *Claims, free agents and drops* and the routine in
+   `references/strategy/<year>/playbook.md`.
+4. Answer in this format:
+
+   > **Do: [add / claim / wait / trade / start] [Player]** — [one-line why].
+   > Drop: [Player], or none.
+   > Risk: [the main way this goes wrong].
 
 ## Notes
 
